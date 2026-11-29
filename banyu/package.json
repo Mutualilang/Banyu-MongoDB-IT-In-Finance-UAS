@@ -1,0 +1,10 @@
+{
+  "name": "banyu-kiosk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Banyu water dispenser kiosk + dashboard (MongoDB storage)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "mongodb": "^6.10.0" }
+}

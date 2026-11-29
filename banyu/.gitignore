@@ -1,0 +1,6 @@
+settings.env
+.env
+node_modules/
+data/
+*.log
+server.js.orig
